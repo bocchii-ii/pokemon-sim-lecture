@@ -1,0 +1,1 @@
+export const BASE_URL = "https://pokedex.route-130.org/api"
